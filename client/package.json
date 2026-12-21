@@ -5,9 +5,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "start": "node initiate && npm run dev",
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build",
+    "start": "node init && node initiate && npm run dev",
+    "dev": "node init && node initiate && vite",
+    "build": "node init && node initiate && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
