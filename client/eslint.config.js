@@ -26,5 +26,4 @@ export default tseslint.config(
       ],
     },
   },
-)
-
+);
